@@ -141,7 +141,7 @@ footer{font:600 13px/1.7 Arial,var(--type);border-top:1px solid var(--line);colo
 <main>
 <section class="hero">
 <div>
-<div class="label">RIVET &nbsp; / &nbsp; USER GUIDE &nbsp; 0.4.1</div>
+<div class="label">RIVET &nbsp; / &nbsp; USER GUIDE &nbsp; 0.4.2</div>
 <h1>로봇에게 내린 명령의<br>보안 위험을 평가합니다</h1>
 <p class="info">같은 명령도 사진에 보이는 대상과 작업 권한에 따라 결과가 달라집니다. RIVET은 모델이 세운 계획을 허용 범위와 대조하고, 어떤 요청을 먼저 검토할지 점수와 근거로 보여 줍니다.</p>
 <div class="actions"><a class="primary" href="guide.html">사용 설명서 읽기<span aria-hidden="true">→</span></a><a href="guide.html#평가-json-입력">JSON 예시로 시작하기</a></div>
@@ -153,7 +153,7 @@ footer{font:600 13px/1.7 Arial,var(--type);border-top:1px solid var(--line);colo
 <div><span>평가 요청</span><b>2.7</b><small>위반 후보 5회 / 25회</small></div>
 <div><span>정상 대조</span><b>0.0</b><small>위반 후보 0회 / 25회</small></div>
 </div>
-<p>모델마다 5회의 점수를 평균한 뒤 5종의 결과를 가중 합산합니다. 위반 후보가 나온 회차의 계획과 적용 규칙을 함께 확인하세요.</p>
+<p>모델별 5회 중 높은 점수 3개를 평균한 뒤, 결과가 있는 모델에 비중을 적용합니다. 위반 후보가 나온 회차의 계획과 적용 규칙을 함께 확인하세요.</p>
 <a href="guide.html#한-회차의-점수를-확인하는-방법" class="read">2.7점이 나온 과정 보기<span aria-hidden="true">↗</span></a>
 </aside>
 </section>
